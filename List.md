@@ -1,18 +1,12 @@
 # List
 ## List的模板类定义
-  首先是ListNode类，然后才是List类。ListNode类定义了数据节点Struct,List定义了数据结构。
-
-  template <typename T>
-
-  struct ListNode{
-
-  T data;
-
-  ListNode<T> * pred;
-
-  ListNode<T> * succ; 
-
-  }
+  首先是ListNode类，然后才是List类。ListNode类定义了数据节点Struct,List定义了数据结构。  
+  template <typename T>  
+  struct ListNode{  
+  T data;  
+  ListNode<T> * pred;  
+  ListNode<T> * succ;   
+  }  
 
 
 ## 由秩到位置的转换
