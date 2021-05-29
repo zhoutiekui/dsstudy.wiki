@@ -7,6 +7,14 @@ struct ListNode{
 T data;  
 ListNode<T> * pred;  
 ListNode<T> * succ;   
+
+// 构造函数
+ListNode(){}
+ListNode(T &e,ListNode<T> * p = NULL, ListNode<T> * s = NULL):data(e),pred(p),succ(s) {}
+
+//操作接口
+ListNode<T> * insertAsPred(T const&e){};
+ListNode<T> * insertAsSucc(T const&e){};
 }  
 ```
 
